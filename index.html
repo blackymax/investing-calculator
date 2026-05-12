@@ -1,0 +1,41 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="index.js" async></script>
+    <title>Инвестиционный калькулятор</title>
+  </head>
+  <body>
+    <h1>Сложный процент</h1>
+    <div>
+      <label for="#start-deposit">Начальный депозит</label>
+      <input id="start-deposit" type="number" />
+    </div>
+
+    <div>
+      <label for="#income">Сумма пополнения</label>
+      <input id="income" type="number" />
+    </div>
+    <div>
+      <label for="#percent">Процентная годовая ставка(10% = 10)</label>
+      <input id="percent" type="number" />
+    </div>
+    <div>
+      <label for="#months">Месяцы</label>
+      <input id="months" type="number" />
+    </div>
+    <div>
+      <button type="submit" id="submit">Рассчитать</button>
+    </div>
+    <table>
+      <thead>
+        <th>Дата:</th>
+        <th>Чистый баланс:</th>
+        <th>Пополнение:</th>
+        <th>Накопления:</th>
+        <th>Прибыль:</th>
+      </thead>
+      <tbody id="calculation-table"></tbody>
+    </table>
+  </body>
+</html>
